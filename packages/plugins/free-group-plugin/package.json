@@ -50,7 +50,7 @@
         "react-dom": "^18",
         "tsup": "^8.0.1",
         "typescript": "^5.8.3",
-        "vitest": "^3.2.4"
+        "vitest": "^4.1.8"
     },
     "peerDependencies": {
         "react": ">=16.8",
