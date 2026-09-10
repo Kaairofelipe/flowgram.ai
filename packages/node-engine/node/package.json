@@ -38,7 +38,7 @@
     "@flowgram.ai/utils": "workspace:*",
     "inversify": "^6.0.1",
     "lodash-es": "^4.17.21",
-    "nanoid": "^5.0.9",
+    "nanoid": "^6.0.1",
     "reflect-metadata": "~0.2.2"
   },
   "devDependencies": {
@@ -52,7 +52,7 @@
     "eslint": "^9.0.0",
     "tsup": "^8.0.1",
     "typescript": "^5.8.3",
-    "vitest": "^3.2.4"
+    "vitest": "^5.0.0"
   },
   "peerDependencies": {
     "react": ">=16.8",

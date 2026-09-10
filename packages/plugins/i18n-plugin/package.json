@@ -42,7 +42,7 @@
     "reflect-metadata": "~0.2.2",
     "tsup": "^8.0.1",
     "typescript": "^5.8.3",
-    "vitest": "^3.2.4"
+    "vitest": "^5.0.0"
   },
   "peerDependencies": {},
   "publishConfig": {
